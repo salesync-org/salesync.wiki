@@ -4,7 +4,7 @@ In order to download necessary tools, clone the repository, and install dependen
 You'll also need the following tools:
 - Git
 - Docker.
--  Maven + JDK `version >=17' (For Java Spring Boot services).
+-  Maven + JDK `version >=17` (For Java Spring Boot services).
 - A preinstalled KeyCloak server `version 24.0.1` (For `authentication` service).
 - At least 1 PostgreSQL database instance `version >=16` (For `authentication`, `type-service`, `record-service` services.
 - Node.js (npm) `version >=18.x.x and <19` (For front-end development and build). 
