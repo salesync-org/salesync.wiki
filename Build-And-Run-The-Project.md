@@ -6,6 +6,7 @@ You'll also need the following tools:
 - Docker.
 -  Maven + JDK `version >=17` (For Java Spring Boot services).
 - A preinstalled KeyCloak server `version 24.0.1` (For `authentication` service).
+- A RabbitMQ server instance (`version  >=3.x.x`).
 - At least 1 PostgreSQL database instance `version >=16` (For `authentication`, `type-service`, `record-service` services.
 - Node.js (npm) `version >=18.x.x and <19` (For front-end development and build). 
 
@@ -22,7 +23,7 @@ These are the services located within subfolders:
 1. Run the following command to build the project using Maven:
 
        mvn clean package
-1. Set up the necessary environment variables for the targeted service as the provided steps [here](#).
+1. Set up the necessary environment variables for the targeted service as the provided steps [here](https://github.com/salesync-org/salesync/wiki/Envinronment-Variables).
 
    The service would be successfully built if there's a display message that includes the phrase `BUILD COMPLETED` once the build is complete.
 1. Run the `jar` package located inside the created `target` folder:
