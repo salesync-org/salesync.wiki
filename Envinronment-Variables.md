@@ -77,3 +77,43 @@ When prompted, enter the password you created to access the keystore file.
 1. `EUREKA_SERVER_URL`: URL of the Eureka (Service Discovery) Server.
 1. `EUREKA_SERVER_HOST`: Address of the server address from which `record-service` is deployed or run on.
 1. `TOKEN_KEY_LOCATION`: Path to the created public key `.pem` file.
+
+# Setting environment variables
+## Configuring Environment Variables for Java Applications
+To configure environment variables when running a Java application, follow these steps:
+1. Create a file named `application-local.properties`.
+2. Store all the variable values in the file as shown in the example below:
+
+```properties
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=type-service
+DB_USER=admin
+DB_PASSWORD=admin
+...
+```
+
+1. When executing the `java -jar` command, reference the created Spring profile file as follows:
+
+       java -jar application.jar --spring.profiles.active=local --spring.config.location=C:/path/to/application-local.properties
+Replace `/path/to/application-local.properties` with the actual path to your file and customize `local` with your preferred profile name.
+
+## Configuring Environment Variables for Docker Containers
+To configure environment variables when running a Docker container, proceed as follows:
+1. Create a file named `local.env`.
+1. Store all the variable values in the file as illustrated below:
+
+```env
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=type-service
+DB_USER=admin
+DB_PASSWORD=admin
+...
+```
+
+When executing `docker run` command, reference the created `local.env` file:
+
+       docker run --env-file C:/path/to/your/local.env type-service:latest
+Replace `/path/to/your/local.env` with the actual path to your file.
+Replace `type-service:latest` with the image name of the service you intend to run. Additional guidance on creating Docker images can be found [here](https://github.com/salesync-org/salesync/wiki/Build-And-Run-With-Container).
