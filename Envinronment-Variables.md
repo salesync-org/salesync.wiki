@@ -114,6 +114,6 @@ DB_PASSWORD=admin
 
 When executing `docker run` command, reference the created `local.env` file:
 
-       docker run --env-file C:/path/to/your/local.env type-service:latest
+       docker run --env-file path/to/your/local.env type-service:latest
 Replace `/path/to/your/local.env` with the actual path to your file.
 Replace `type-service:latest` with the image name of the service you intend to run. Additional guidance on creating Docker images can be found [here](https://github.com/salesync-org/salesync/wiki/Build-And-Run-With-Container).
