@@ -15,7 +15,7 @@ This architecture empowers businesses with flexibility, scalability, and efficie
 | Service/Server     | Technology         | Default Port |
 |--------------------|--------------------|--------------|
 | `api-gateway`      | Java Spring Boot   |     8083     |
-| `authentication`   | Java Spring Boot   |     8083     |
+| `authentication`   | Java Spring Boot   |     8082     |
 | `type-service`     | Java Spring Boot   |     5000     |
 | `record-service`   | Java Spring Boot   |     8292     |
 | `service-registry` | Java Spring Boot   |     8761     |
